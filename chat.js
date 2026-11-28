@@ -89,7 +89,7 @@
       "Vinay is developing skills in coding, research, problem solving, and creative thinking. He is learning to build responsive, accessible web experiences, one experiment at a time.", [["Explore skills", "#skills"]]
     ];
     if (/project|portfolio|work|experience/.test(q) && !/homework|work out|write|explain/.test(q)) return [
-      "Vinay’s selected-work section is ready for the projects and experiments he is developing. The current project cards are placeholders; completed project details have not been added yet.", [["View selected work", "#projects"]]
+      "Vinay’s Constitution of India website is live. It’s an educational project for exploring India’s Constitution. You can open it from Project 01 in the selected-work section. More projects and experiments are in progress.", [["View selected work", "#projects"]]
     ];
     if (/about|vinay|upsc|journey|who|ಯಾರು/.test(q) && !/explain|teach|syllabus|exam|question|study plan|prepare/.test(q)) return [
       "Vinay Pawar is a UPSC aspirant and aspiring developer. He enjoys understanding people and systems, solving practical problems, and turning ideas into useful digital experiences.", [["About Vinay", "#about"]]
