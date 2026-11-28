@@ -108,3 +108,8 @@ body { overflow-x: clip; }
   .slogan-copy { font-size: clamp(16px, 3.4vw, 28px); text-align: left; }
   .slogan-art { width: min(100%, 390px); }
 }
+
+/* Italic editorial lettering for the Constitution of India project. */
+.constitution-project h3, .constitution-project .project-placeholder { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 500; letter-spacing: .02em; }
+.constitution-project .project-placeholder { padding: 20px; font-size: clamp(25px, 3.2vw, 40px); line-height: 1.25; color: #f4dfb1; letter-spacing: .015em; text-shadow: 0 3px 20px #0007; }
+.constitution-project h3 { font-size: clamp(25px, 2.4vw, 34px); line-height: 1.25; }
