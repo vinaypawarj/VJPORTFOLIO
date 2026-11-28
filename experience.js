@@ -2,7 +2,7 @@
   document.documentElement.classList.add("experience-ready");
   const intro = document.querySelector("#portfolio-intro");
   const remainingLabel = document.querySelector("#intro-remaining");
-  const DURATION = 20000;
+  const DURATION = 5000;
 
   if (intro && remainingLabel && typeof intro.showModal === "function") {
     let remaining = DURATION;
